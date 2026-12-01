@@ -1,0 +1,13 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.DS_Store
+
+# SPM
+.build/
+.swiftpm/
+
+# Секреты (ключ LLM появится позже, закладываем сразу)
+Secrets.xcconfig

@@ -11,7 +11,7 @@ import SwiftUI
 struct AIWeatherCopilotApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CityListView()
         }
     }
 }
